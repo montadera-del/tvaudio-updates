@@ -1,0 +1,18 @@
+{
+    "normal":  {
+                   "versionCode":  148,
+                   "versionName":  "3.39",
+                   "minVersionCode":  0,
+                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.39/TVAudioDelay-3.39-normal.apk",
+                   "notes":  "حمايه اضافيه",
+                   "published":  "2026-12-07 19:07"
+               },
+    "other":  {
+                  "versionCode":  151,
+                  "versionName":  "3.42",
+                  "minVersionCode":  0,
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/other-3.42/TVAudioBox-3.42-other.apk",
+                  "notes":  "حمايه اضافيه",
+                  "published":  "2026-12-07 19:08"
+              }
+}
