@@ -24,11 +24,11 @@
                  "published":  "2026-12-07 19:23"
              },
     "tiger":  {
-                  "versionCode":  153,
-                  "versionName":  "3.44",
-                  "minVersionCode":  153,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.44/TVAudioBox-3.44-tiger.apk",
-                  "notes":  "",
-                  "published":  "2026-12-07 19:44"
+                  "versionCode":  154,
+                  "versionName":  "3.45",
+                  "minVersionCode":  154,
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.45/TVAudioBox-3.45-tiger.apk",
+                  "notes":  "تحديث",
+                  "published":  "2026-12-07 20:06"
               }
 }
