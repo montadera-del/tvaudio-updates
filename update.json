@@ -14,5 +14,21 @@
                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/other-3.42/TVAudioBox-3.42-other.apk",
                   "notes":  "حمايه اضافيه",
                   "published":  "2026-12-07 19:08"
+              },
+    "aosp":  {
+                 "versionCode":  152,
+                 "versionName":  "3.43",
+                 "minVersionCode":  0,
+                 "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/aosp-3.43/TVAudioBox-3.43-aosp.apk",
+                 "notes":  "حمايه اضافيه",
+                 "published":  "2026-12-07 19:23"
+             },
+    "tiger":  {
+                  "versionCode":  152,
+                  "versionName":  "3.43",
+                  "minVersionCode":  0,
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.43/TVAudioBox-3.43-tiger.apk",
+                  "notes":  "حمايه اضافيه",
+                  "published":  "2026-12-07 19:23"
               }
 }
