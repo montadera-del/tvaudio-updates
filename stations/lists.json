@@ -1,3 +1,247 @@
 {
-  "lists": []
+    "lists":  [
+                  {
+                      "id":  "2c221718b3a0",
+                      "name":  "SATFamily montader",
+                      "for":  [
+                                  "h:49d0852420fb4e0f3a1a70de6bc31932",
+                                  "h:4f370a56a38b7eccb843b407a6b7299c",
+                                  "h:cff994bff20c2d56c8fd194155787d47"
+                              ],
+                      "channels":  [
+                                       {
+                                           "name":  "SatFamily-4k-Match",
+                                           "url":  "http://stereofm.live/SF4K-Match/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-1",
+                                           "url":  "http://stereofm.live/SF4K-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-2",
+                                           "url":  "http://stereofm.live/SF4K-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-3",
+                                           "url":  "http://stereofm.live/SF4K-3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-4",
+                                           "url":  "http://stereofm.live/SF4K-4/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-5",
+                                           "url":  "http://stereofm.live/SF4K-5/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-6",
+                                           "url":  "http://stereofm.live/SF4K-6/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-7",
+                                           "url":  "http://stereofm.live/SF4K-7/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-8",
+                                           "url":  "http://stereofm.live/SF4K-8/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-9",
+                                           "url":  "http://stereofm.live/SF4K-9/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-ADPREM-1",
+                                           "url":  "http://stereofm.live/SF4K-AD1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-ADPREM-2",
+                                           "url":  "http://stereofm.live/SF4K-AD2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Bundesliga-1",
+                                           "url":  "http://stereofm.live/SF4K-Bundesliga-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Bundesliga-2",
+                                           "url":  "http://stereofm.live/SF4K-Bundesliga-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra1",
+                                           "url":  "http://stereofm.live/SF4K-XTRA1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra2",
+                                           "url":  "http://stereofm.live/SF4K-XTRA2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra3",
+                                           "url":  "http://stereofm.live/SF4K-XTRA3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra4",
+                                           "url":  "http://stereofm.live/SF4K-XTRA4/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra5",
+                                           "url":  "http://stereofm.live/SF4K-XTRA5/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Xtra6",
+                                           "url":  "http://stereofm.live/SF4K-XTRA6/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-FR1",
+                                           "url":  "http://stereofm.live/SF4K-FR1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-FR2",
+                                           "url":  "http://stereofm.live/SF4K-FR2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Match-Vip",
+                                           "url":  "http://stereofm.live/SFVIP-Match/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-1-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-2-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-3-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-4/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-5-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-5/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-6-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-6/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-7-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-7/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-8-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-8/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-9-VIP",
+                                           "url":  "http://stereofm.live/SFVIP-9/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Thamanyah-1",
+                                           "url":  "http://stereofm.live/SF4K-Thamanyah-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Thamanyah-2",
+                                           "url":  "http://stereofm.live/SF4K-Thamanyah-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Thamanyah-3",
+                                           "url":  "http://stereofm.live/SF4K-Thamanyah-3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4k-Match Low",
+                                           "url":  "http://stereofm.live/SFLOW-Match/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-1-Low",
+                                           "url":  "http://stereofm.live/SFLOW-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-2-Low",
+                                           "url":  "http://stereofm.live/SFLOW-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-3-Low",
+                                           "url":  "http://stereofm.live/SFLOW-3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-4-Low",
+                                           "url":  "http://stereofm.live/SFLOW-4/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-5-Low",
+                                           "url":  "http://stereofm.live/SFLOW-5/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-6-Low",
+                                           "url":  "http://stereofm.live/SFLOW-6/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-7-Low",
+                                           "url":  "http://stereofm.live/SFLOW-7/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-8-Low",
+                                           "url":  "http://stereofm.live/SFLOW-8/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-9-Low",
+                                           "url":  "http://stereofm.live/SFLOW-9/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Ad1-Low",
+                                           "url":  "http://stereofm.live/SFLOW-AD1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Ad2-Low",
+                                           "url":  "http://stereofm.live/SFLOW-AD2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Xtra1-Low",
+                                           "url":  "http://stereofm.live/SFLOW-XTRA1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Xtra2-Low",
+                                           "url":  "http://stereofm.live/SFLOW-XTRA2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-Xtra3-Low",
+                                           "url":  "http://stereofm.live/SFLOW-XTRA3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Alkass-5",
+                                           "url":  "http://stereofm.live/SF4K-Alkass-5/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Alkass-6",
+                                           "url":  "http://stereofm.live/SF4K-Alkass-6/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Alkass-7",
+                                           "url":  "http://stereofm.live/SF4K-Alkass-7/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SF4K-Alkass-8",
+                                           "url":  "http://stereofm.live/SF4K-Alkass-8/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-SHAHID-SPORTS-1",
+                                           "url":  "http://stereofm.live/SF4K-SHAHID-SPORTS-1/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-SHAHID-SPORTS-2",
+                                           "url":  "http://stereofm.live/SF4K-SHAHID-SPORTS-2/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-SHAHID-SPORTS-3",
+                                           "url":  "http://stereofm.live/SF4K-SHAHID-SPORTS-3/mpegts?token=07828199787"
+                                       },
+                                       {
+                                           "name":  "SatFamily-SHAHID-SPORTS-4",
+                                           "url":  "http://stereofm.live/SF4K-SHAHID-SPORTS-4/mpegts?token=07828199787"
+                                       }
+                                   ]
+                  }
+              ]
 }
