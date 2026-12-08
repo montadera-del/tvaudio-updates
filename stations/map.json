@@ -1,4 +1,13 @@
 {
-  "updated": "2026-12-08 00:27",
-  "map": {}
+    "map":  {
+                "SatFamily-4k-1":  1,
+                "SatFamily-4k-2":  2,
+                "SatFamily-4k-3":  3,
+                "SatFamily-4k-4":  3,
+                "SatFamily-4k-5":  5,
+                "SatFamily-4k-6":  6,
+                "SatFamily-4k-7":  7,
+                "SatFamily-4k-8":  8,
+                "SatFamily-4k-9":  9
+            }
 }
