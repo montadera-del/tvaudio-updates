@@ -1,14 +1,5 @@
 {
     "map":  {
-                "SatFamily-4k-1":  1,
-                "SatFamily-4k-2":  2,
-                "SatFamily-4k-3":  3,
-                "SatFamily-4k-4":  3,
-                "SatFamily-4k-5":  5,
-                "SatFamily-4k-6":  6,
-                "SatFamily-4k-7":  7,
-                "SatFamily-4k-8":  8,
-                "SatFamily-4k-9":  9,
                 "FoX FM 1":  1,
                 "FoX FM 2":  2,
                 "FoX FM 3":  3,
@@ -17,6 +8,21 @@
                 "FoX FM 6":  6,
                 "FoX FM 7":  7,
                 "FoX FM 8":  8,
-                "FoX FM 9":  9
+                "FoX FM 9":  9,
+                "FoX FM StarzPlay 1":  "net:starz:1",
+                "FoX FM StarzPlay 2":  "net:starz:2",
+                "FoX FM Shasha 1":  "net:shasha:1",
+                "FoX FM Shasha 2":  "net:shasha:2",
+                "FoX FM Shahid 1":  "net:shahid:1",
+                "FoX FM Shahid 2":  "net:shahid:2",
+                "SatFamily-4k-1":  1,
+                "SatFamily-4k-2":  2,
+                "SatFamily-4k-3":  3,
+                "SatFamily-4k-4":  3,
+                "SatFamily-4k-5":  5,
+                "SatFamily-4k-6":  6,
+                "SatFamily-4k-7":  7,
+                "SatFamily-4k-8":  8,
+                "SatFamily-4k-9":  9
             }
 }
