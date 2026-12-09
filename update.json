@@ -1,11 +1,11 @@
 {
     "normal":  {
-                   "versionCode":  160,
-                   "versionName":  "3.51",
+                   "versionCode":  162,
+                   "versionName":  "3.53",
                    "minVersionCode":  160,
-                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.51/TVAudioDelay-3.51-normal.apk",
-                   "notes":  "تحديث روابط صوتيات فوكس",
-                   "published":  "2026-12-09 16:31"
+                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.53/TVAudioDelay-3.53-normal.apk",
+                   "notes":  "",
+                   "published":  "2026-12-09 20:30"
                },
     "other":  {
                   "versionCode":  160,
