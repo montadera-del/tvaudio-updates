@@ -1,11 +1,11 @@
 {
     "normal":  {
-                   "versionCode":  162,
-                   "versionName":  "3.53",
+                   "versionCode":  164,
+                   "versionName":  "3.55",
                    "minVersionCode":  160,
-                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.53/TVAudioDelay-3.53-normal.apk",
+                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.55/TVAudioDelay-3.55-normal.apk",
                    "notes":  "",
-                   "published":  "2026-12-09 20:30"
+                   "published":  "2026-12-09 21:46"
                },
     "other":  {
                   "versionCode":  160,
@@ -24,11 +24,11 @@
                  "published":  "2026-12-09 16:32"
              },
     "tiger":  {
-                  "versionCode":  160,
-                  "versionName":  "3.51",
+                  "versionCode":  164,
+                  "versionName":  "3.55",
                   "minVersionCode":  160,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.51/TVAudioBox-3.51-tiger.apk",
-                  "notes":  "تحديث روابط صوتيات فوكس",
-                  "published":  "2026-12-09 16:32"
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.55/TVAudioBox-3.55-tiger.apk",
+                  "notes":  "",
+                  "published":  "2026-12-09 21:47"
               }
 }
