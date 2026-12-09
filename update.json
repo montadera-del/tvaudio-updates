@@ -8,27 +8,27 @@
                    "published":  "2026-12-09 16:31"
                },
     "other":  {
-                  "versionCode":  158,
-                  "versionName":  "3.49",
-                  "minVersionCode":  0,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/other-3.49/TVAudioBox-3.49-other.apk",
-                  "notes":  "",
-                  "published":  "2026-12-08 20:56"
+                  "versionCode":  160,
+                  "versionName":  "3.51",
+                  "minVersionCode":  160,
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/other-3.51/TVAudioBox-3.51-other.apk",
+                  "notes":  "تحديث روابط صوتيات فوكس",
+                  "published":  "2026-12-09 16:32"
               },
     "aosp":  {
-                 "versionCode":  158,
-                 "versionName":  "3.49",
-                 "minVersionCode":  0,
-                 "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/aosp-3.49/TVAudioBox-3.49-aosp.apk",
-                 "notes":  "",
-                 "published":  "2026-12-08 20:56"
+                 "versionCode":  160,
+                 "versionName":  "3.51",
+                 "minVersionCode":  160,
+                 "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/aosp-3.51/TVAudioBox-3.51-aosp.apk",
+                 "notes":  "تحديث روابط صوتيات فوكس",
+                 "published":  "2026-12-09 16:32"
              },
     "tiger":  {
-                  "versionCode":  158,
-                  "versionName":  "3.49",
-                  "minVersionCode":  154,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.49/TVAudioBox-3.49-tiger.apk",
-                  "notes":  "",
-                  "published":  "2026-12-08 20:56"
+                  "versionCode":  160,
+                  "versionName":  "3.51",
+                  "minVersionCode":  160,
+                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.51/TVAudioBox-3.51-tiger.apk",
+                  "notes":  "تحديث روابط صوتيات فوكس",
+                  "published":  "2026-12-09 16:32"
               }
 }
