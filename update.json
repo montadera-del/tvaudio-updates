@@ -1,11 +1,11 @@
 {
     "normal":  {
-                   "versionCode":  164,
-                   "versionName":  "3.55",
-                   "minVersionCode":  160,
-                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.55/TVAudioDelay-3.55-normal.apk",
+                   "versionCode":  172,
+                   "versionName":  "3.63",
+                   "minVersionCode":  172,
+                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.63/TVAudioDelay-3.63-normal.apk",
                    "notes":  "",
-                   "published":  "2026-12-09 21:46"
+                   "published":  "2026-12-11 01:43"
                },
     "other":  {
                   "versionCode":  160,
