@@ -1,34 +1,34 @@
 {
-    "normal":  {
-                   "versionCode":  178,
-                   "versionName":  "3.69",
-                   "minVersionCode":  178,
-                   "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/normal-3.69/TVAudioDelay-3.69-normal.apk",
-                   "notes":  "",
-                   "published":  "2026-12-12 19:55"
-               },
-    "other":  {
-                  "versionCode":  178,
-                  "versionName":  "3.69",
-                  "minVersionCode":  178,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/other-3.69/TVAudioBox-3.69-other.apk",
-                  "notes":  "",
-                  "published":  "2026-12-12 19:56"
-              },
-    "aosp":  {
-                 "versionCode":  178,
-                 "versionName":  "3.69",
-                 "minVersionCode":  178,
-                 "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/aosp-3.69/TVAudioBox-3.69-aosp.apk",
-                 "notes":  "",
-                 "published":  "2026-12-12 19:55"
-             },
-    "tiger":  {
-                  "versionCode":  178,
-                  "versionName":  "3.69",
-                  "minVersionCode":  178,
-                  "url":  "https://github.com/montadera-del/tvaudio-updates/releases/download/tiger-3.69/TVAudioBox-3.69-tiger.apk",
-                  "notes":  "",
-                  "published":  "2026-12-12 19:56"
-              }
+  "normal": {
+    "versionCode": 178,
+    "versionName": "3.69",
+    "minVersionCode": 178,
+    "url": "https://tvaudio-api.montadera.workers.dev/v1/apk?line=normal&v=3.69",
+    "notes": "",
+    "published": "2026-12-12 19:55"
+  },
+  "other": {
+    "versionCode": 178,
+    "versionName": "3.69",
+    "minVersionCode": 178,
+    "url": "https://tvaudio-api.montadera.workers.dev/v1/apk?line=other&v=3.69",
+    "notes": "",
+    "published": "2026-12-12 19:56"
+  },
+  "aosp": {
+    "versionCode": 178,
+    "versionName": "3.69",
+    "minVersionCode": 178,
+    "url": "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp&v=3.69",
+    "notes": "",
+    "published": "2026-12-12 19:55"
+  },
+  "tiger": {
+    "versionCode": 178,
+    "versionName": "3.69",
+    "minVersionCode": 178,
+    "url": "https://tvaudio-api.montadera.workers.dev/v1/apk?line=tiger&v=3.69",
+    "notes": "",
+    "published": "2026-12-12 19:56"
+  }
 }
