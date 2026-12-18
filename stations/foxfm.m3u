@@ -1,67 +1,67 @@
 #EXTM3U
 #EXTINF:-1,FoX FM Live 1
-https://vulpfm.cc/live1
+http://vulpfm.cc/live1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Live 2
-https://vulpfm.cc/live2
+http://vulpfm.cc/live2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Live 3
-https://vulpfm.cc/live3
+http://vulpfm.cc/live3?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Live 4
-https://vulpfm.cc/live4
+http://vulpfm.cc/live4?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 1
-https://vulpfm.cc/1
+http://vulpfm.cc/1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 2
-https://vulpfm.cc/2
+http://vulpfm.cc/2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 3
-https://vulpfm.cc/3
+http://vulpfm.cc/3?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 4
-https://vulpfm.cc/4
+http://vulpfm.cc/4?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 5
-https://vulpfm.cc/5
+http://vulpfm.cc/5?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 6
-https://vulpfm.cc/6
+http://vulpfm.cc/6?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 7
-https://vulpfm.cc/7
+http://vulpfm.cc/7?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 8
-https://vulpfm.cc/8
+http://vulpfm.cc/8?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM 9
-https://vulpfm.cc/9
+http://vulpfm.cc/9?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM StarzPlay 1
-https://vulpfm.cc/starzplay1
+http://vulpfm.cc/starzplay1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM StarzPlay 2
-https://vulpfm.cc/starzplay2
+http://vulpfm.cc/starzplay2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Shasha 1
-https://vulpfm.cc/shasha1
+http://vulpfm.cc/shasha1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Shasha 2
-https://vulpfm.cc/shasha2
+http://vulpfm.cc/shasha2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Thmanyah 1
-https://vulpfm.cc/thmanyah1
+http://vulpfm.cc/thmanyah1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Thmanyah 2
-https://vulpfm.cc/thmanyah2
+http://vulpfm.cc/thmanyah2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Thmanyah 3
-https://vulpfm.cc/thmanyah3
+http://vulpfm.cc/thmanyah3?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Shahid 1
-https://vulpfm.cc/shahid1
+http://vulpfm.cc/shahid1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Shahid 2
-https://vulpfm.cc/shahid2
+http://vulpfm.cc/shahid2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Alkass 5
-https://vulpfm.cc/alkass5
+http://vulpfm.cc/alkass5?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Alkass 6
-https://vulpfm.cc/alkass6
+http://vulpfm.cc/alkass6?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Alkass 7
-https://vulpfm.cc/alkass7
+http://vulpfm.cc/alkass7?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Alkass 8
-https://vulpfm.cc/alkass8
+http://vulpfm.cc/alkass8?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Xtra 1
-https://vulpfm.cc/xtra1
+http://vulpfm.cc/xtra1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Xtra 2
-https://vulpfm.cc/xtra2
+http://vulpfm.cc/xtra2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM Xtra 3
-https://vulpfm.cc/xtra3
+http://vulpfm.cc/xtra3?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM EN 1
-https://vulpfm.cc/en1
+http://vulpfm.cc/en1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM EN 2
-https://vulpfm.cc/en2
+http://vulpfm.cc/en2?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM FR 1
-https://vulpfm.cc/fr1
+http://vulpfm.cc/fr1?token={FOX_TOKEN}
 #EXTINF:-1,FoX FM FR 2
-https://vulpfm.cc/fr2
+http://vulpfm.cc/fr2?token={FOX_TOKEN}
