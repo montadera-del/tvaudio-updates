@@ -16,12 +16,12 @@
                   "published":  "2026-12-18 13:40"
               },
     "aosp":  {
-                 "versionCode":  186,
-                 "versionName":  "3.77",
+                 "versionCode":  187,
+                 "versionName":  "3.78",
                  "minVersionCode":  1,
-                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.77",
+                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.78",
                  "notes":  "",
-                 "published":  "2026-12-25 01:48"
+                 "published":  "2026-12-25 02:17"
              },
     "tiger":  {
                   "versionCode":  184,
