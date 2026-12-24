@@ -16,12 +16,12 @@
                   "published":  "2026-12-18 13:40"
               },
     "aosp":  {
-                 "versionCode":  184,
-                 "versionName":  "3.75",
+                 "versionCode":  185,
+                 "versionName":  "3.76",
                  "minVersionCode":  1,
-                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.75",
-                 "notes":  "تحديث سيرفرات صوتيات fox fm \r\nاضافة ميزة اعادة المزامنه عند انقطاع الصوت \r\n(الاعدادت \u003e\u003e المزامنه التلقائيه \u003e\u003eاعادة مزامنه الصوت  عند انقطاع الصوت)\r\n\r\nلاجهزة amlogic x3 \r\nفي حال حدثة مشكله في تثبيت التحديث تحميل البرنامج عبر تطبيق الdownloader\r\nDownloader code: 4671360",
-                 "published":  "2026-12-18 13:39"
+                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.76",
+                 "notes":  "",
+                 "published":  "2026-12-24 23:40"
              },
     "tiger":  {
                   "versionCode":  184,
