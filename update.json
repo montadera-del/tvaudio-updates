@@ -1,11 +1,11 @@
 {
     "normal":  {
-                   "versionCode":  189,
-                   "versionName":  "3.80",
+                   "versionCode":  191,
+                   "versionName":  "3.82",
                    "minVersionCode":  1,
-                   "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=normal\u0026v=3.80",
-                   "notes":  "• المظهر والتنسيق: أنماط ألوان ولون تمييز وحدة اللون\n• إعدادات المزامنة مرتبة في صفحات، وإعدادات انقطاع الصوت (الترحيل) بثلاثة خيارات\n• زر فتح خيارات المطور بأكثر من طريقة\n• ترتيب جديد لصفحة التحكم بالهاتف مع المزامنة\n• إصلاحات",
-                   "published":  "2026-12-25 03:37"
+                   "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=normal\u0026v=3.82",
+                   "notes":  "",
+                   "published":  "2026-12-25 14:12"
                },
     "other":  {
                   "versionCode":  184,
@@ -16,12 +16,12 @@
                   "published":  "2026-12-18 13:40"
               },
     "aosp":  {
-                 "versionCode":  190,
-                 "versionName":  "3.81",
+                 "versionCode":  191,
+                 "versionName":  "3.82",
                  "minVersionCode":  1,
-                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.81",
+                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.82",
                  "notes":  "",
-                 "published":  "2026-12-25 13:54"
+                 "published":  "2026-12-25 14:12"
              },
     "tiger":  {
                   "versionCode":  184,
