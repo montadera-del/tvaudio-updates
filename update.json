@@ -1,34 +1,34 @@
 {
     "normal":  {
-                   "versionCode":  191,
-                   "versionName":  "3.82",
+                   "versionCode":  193,
+                   "versionName":  "3.84",
                    "minVersionCode":  1,
-                   "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=normal\u0026v=3.82",
-                   "notes":  "",
-                   "published":  "2026-12-25 14:12"
+                   "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=normal\u0026v=3.84",
+                   "notes":  "- اضافة امكانية تغير المظهر ولون التطبيق\r\n- اعادة مزامنه الصوت عند الترحيل بثلاث خيارات (ايقاف وتشغيل/اعادة مزامنة الصوت/مزامنه كامله)\r\n-في حال حدث التطبيق واعادة تنصيبه يتطلب اعادة ربط الجهاز والا لا تعمل المزامنه فقط التحديث المباشر بدون حذف لايحتاج اعادة الربط\r\n-في اجهزة معابج amlogic x3 في حال فشل التحديث نزل التكبيق من كود داونلودر  5247290 بدون حذف التطبيق",
+                   "published":  "2026-12-26 15:03"
                },
     "other":  {
-                  "versionCode":  184,
-                  "versionName":  "3.75",
+                  "versionCode":  193,
+                  "versionName":  "3.84",
                   "minVersionCode":  1,
-                  "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=other\u0026v=3.75",
-                  "notes":  "تحديث سيرفرات صوتيات fox fm \r\nاضافة ميزة اعادة المزامنه عند انقطاع الصوت \r\n(الاعدادت \u003e\u003e المزامنه التلقائيه \u003e\u003eاعادة مزامنه الصوت  عند انقطاع الصوت)\r\n\r\nلاجهزة amlogic x3 \r\nفي حال حدثة مشكله في تثبيت التحديث تحميل البرنامج عبر تطبيق الdownloader\r\nDownloader code: 4671360",
-                  "published":  "2026-12-18 13:40"
+                  "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=other\u0026v=3.84",
+                  "notes":  "- اضافة امكانية تغير المظهر ولون التطبيق\r\n- اعادة مزامنه الصوت عند الترحيل بثلاث خيارات (ايقاف وتشغيل/اعادة مزامنة الصوت/مزامنه كامله)\r\n-في حال حدث التطبيق واعادة تنصيبه يتطلب اعادة ربط الجهاز والا لا تعمل المزامنه فقط التحديث المباشر بدون حذف لايحتاج اعادة الربط\r\n-في اجهزة معابج amlogic x3 في حال فشل التحديث نزل التكبيق من كود داونلودر  5247290 بدون حذف التطبيق",
+                  "published":  "2026-12-26 15:03"
               },
     "aosp":  {
-                 "versionCode":  191,
-                 "versionName":  "3.82",
+                 "versionCode":  193,
+                 "versionName":  "3.84",
                  "minVersionCode":  1,
-                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.82",
-                 "notes":  "",
-                 "published":  "2026-12-25 14:12"
+                 "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=aosp\u0026v=3.84",
+                 "notes":  "- اضافة امكانية تغير المظهر ولون التطبيق\r\n- اعادة مزامنه الصوت عند الترحيل بثلاث خيارات (ايقاف وتشغيل/اعادة مزامنة الصوت/مزامنه كامله)\r\n-في حال حدث التطبيق واعادة تنصيبه يتطلب اعادة ربط الجهاز والا لا تعمل المزامنه فقط التحديث المباشر بدون حذف لايحتاج اعادة الربط\r\n-في اجهزة معابج amlogic x3 في حال فشل التحديث نزل التكبيق من كود داونلودر  5247290 بدون حذف التطبيق",
+                 "published":  "2026-12-26 15:03"
              },
     "tiger":  {
-                  "versionCode":  184,
-                  "versionName":  "3.75",
+                  "versionCode":  193,
+                  "versionName":  "3.84",
                   "minVersionCode":  1,
-                  "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=tiger\u0026v=3.75",
-                  "notes":  "",
-                  "published":  "2026-12-19 17:21"
+                  "url":  "https://tvaudio-api.montadera.workers.dev/v1/apk?line=tiger\u0026v=3.84",
+                  "notes":  "- اضافة امكانية تغير المظهر ولون التطبيق\r\n- اعادة مزامنه الصوت عند الترحيل بثلاث خيارات (ايقاف وتشغيل/اعادة مزامنة الصوت/مزامنه كامله)\r\n-في حال حدث التطبيق واعادة تنصيبه يتطلب اعادة ربط الجهاز والا لا تعمل المزامنه فقط التحديث المباشر بدون حذف لايحتاج اعادة الربط\r\n-في اجهزة معابج amlogic x3 في حال فشل التحديث نزل التكبيق من كود داونلودر  5247290 بدون حذف التطبيق",
+                  "published":  "2026-12-26 15:04"
               }
 }
